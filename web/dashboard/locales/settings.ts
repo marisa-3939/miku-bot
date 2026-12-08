@@ -1,0 +1,56 @@
+/** Matching product copy for dashboard chat configuration. */
+import { zh as managementZh, en as managementEn } from '../management-locales.ts'
+
+export const settingsZh = {
+  ...managementZh,
+  presetHelp: '',
+  variableConfig: '变量配置', scene: '场景', owner_private: '与我的私聊', other_private: '与他人私聊', group: '群聊', social: '社交平台',
+  mandatory: '必须启用', managerNote: '管理备注（不发送给模型）', briefCharacters: '回复后台简述目标字数',
+  variableHelp: '这些值替换进提示词，仅作为模型回复目标，不强制截断或限制。后台简述不会发送给聊天对象',
+  variableScopeHelp: '此处只管理替换进模型上下文的变量；上下文条数、投递间隔和重试等运行参数在聊天行为中配置',
+  memoryLayer: '沉淀层', window: '窗口层', legacyActive: '保留的活跃层消息',
+  staticBlockHelp: '静态功能块必须启用，可调整顺序、编辑备注和提示词；名称及消息角色由程序固定',
+  masterTemplateHelp: '支持 {{Master}}：外部平台替换为昵称（平台：账号），内部适配器替换为 Master',
+
+  socialCoalesceMs: '社交平台消息合并等待（秒）', failure: '操作未完成，请保留输入并重试', retry: '重试', title: '聊天设置', behavior: '聊天行为', presets: '聊天预设', prompts: '功能提示词',
+  sceneConfig: '场景配置',
+  general: '回复与上下文', delivery: '摘要、投递与重试',
+  loadFailed: '设置加载失败，请重试', conflict: '设置已在其他页面更新，请加载最新设置后合并你的草稿',
+  reload: '加载最新设置', discard: '放弃修改', unsaved: '有未保存的修改',
+  unsavedHelp: '保存当前修改后继续，或放弃修改', saveContinue: '保存并继续', stay: '继续编辑',
+  promptHelp: '功能策略为全局配置，切换聊天预设不会改变它们；程序约束由控制器维护',
+  editable: '可编辑策略', readonly: '只读程序约束', condition: '生效条件', location: '执行位置',
+  variables: '运行时变量', defaultPolicy: '恢复默认', preview: '组装预览',
+  previewHelp: '使用当前草稿预览，不调用模型；历史、消息与事件仅显示占位符',
+  static: '静态层', history: '历史与摘要', active: '活跃层', background: '后台任务', tools: '工具说明',
+  promptFormatHelp: '输出协议及当前平台能力在功能提示词中查看；人设保存在普通预设块中',
+  saved: '聊天设置已保存', invalid: '请检查预设、数值范围和字段要求',
+  disabledFeature: '显示全部功能模板，包括当前未启用的功能',
+} as const
+
+export const settingsEn: Record<keyof typeof settingsZh, string> = {
+  ...managementEn,
+  variableConfig: 'Variables', scene: 'Scene', owner_private: 'Private chat with me', other_private: 'Private chat with others', group: 'Group chat', social: 'Social platform',
+  mandatory: 'Required', managerNote: 'Manager note (excluded from model input)', briefCharacters: 'Backend brief character target',
+  variableHelp: 'Values are substituted into prompts as reply targets. They do not truncate or reject responses. The backend brief is not sent to chat participants.',
+  variableScopeHelp: 'Only model-context substitutions belong here. History counts, delivery delays and retry timing belong in Chat behavior.',
+  memoryLayer: 'Committed memory', window: 'History window', legacyActive: 'Retained active messages',
+  staticBlockHelp: 'Static functions are required. Edit their order, notes and prompts; names and message roles are fixed.',
+  masterTemplateHelp: 'Use {{Master}} for the configured owner: nickname (platform: account) externally, or Master in the internal adapter.',
+
+  presetHelp: '',
+  socialCoalesceMs: 'Social message coalescing (seconds)', failure: 'Could not complete the operation. Keep your input and retry.', retry: 'Retry', title: 'Chat settings', behavior: 'Chat behavior', presets: 'Chat presets', prompts: 'Functional prompts',
+  sceneConfig: 'Scene configuration',
+  general: 'Replies and context', delivery: 'Summaries, delivery and retries',
+  loadFailed: 'Could not load settings. Retry.', conflict: 'Settings changed in another page. Load the latest settings and merge your draft.',
+  reload: 'Load latest settings', discard: 'Discard changes', unsaved: 'Unsaved changes',
+  unsavedHelp: 'Save your changes before continuing, or discard them.', saveContinue: 'Save and continue', stay: 'Keep editing',
+  promptHelp: 'Functional policies are global and independent of character presets. The controller owns program requirements.',
+  editable: 'Editable policy', readonly: 'Read-only program requirement', condition: 'Applies when', location: 'Execution location',
+  variables: 'Runtime variables', defaultPolicy: 'Restore default', preview: 'Assembly preview',
+  previewHelp: 'Preview this draft without model requests. History, messages and events use placeholders.',
+  static: 'Static layer', history: 'History and summaries', active: 'Active layer', background: 'Background tasks', tools: 'Tool descriptions',
+  promptFormatHelp: 'See functional prompts for output protocols and platform capabilities. Character text belongs to ordinary preset blocks.',
+  saved: 'Chat settings saved', invalid: 'Check preset requirements and numeric field ranges.',
+  disabledFeature: 'All templates are shown, including features that are currently disabled.',
+}

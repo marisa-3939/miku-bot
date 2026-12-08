@@ -1,0 +1,19 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`parses timer labels after the complete final reply with event memory=false > static timer label instruction 1`] = `
+[
+  {
+    "content": "每次最终聊天回复都必须在 reply 对象的顶层添加 behaviorActions.nextTimer:{interval,motivation}，与 brief/messages 或 version/reply/memoryActions 并列，不放进实际发送的正文。工具选择、普通原生工具调用和后台任务不填写。send_voice 直接交付最终回复时，在工具参数 nextTimer 中提供这两个标签，标签不朗读。interval 表示下一次主动交流机会的间隔，只选 soon（很快）、later（一会）、long（较长）、very_long（很长）、off（不主动，不设置机会）；具体计时由控制器决定。motivation 表示你认为下一次主动聊天的理由有多充分，只选 certain（确定要主动）、likely（70%主动）、possible（50%主动）、unlikely（30%主动）、rare（10%主动）。这些是意愿档位，不是发言承诺；即使 certain，到期也可能因上下文不合适而不说话。评估交流是否自然结束、是否有值得稍后接起的话题及是否会打扰；无需编写任务目的或未来文案。不需要自动接话时选 off。此标签只管理自动定时机会；需要明确创建、查询或取消计划时仍调用 plan_opportunity，不能输出 nextOpportunity。",
+    "role": "system",
+  },
+]
+`;
+
+exports[`parses timer labels after the complete final reply with event memory=true > static timer label instruction 1`] = `
+[
+  {
+    "content": "每次最终聊天回复都必须在 reply 对象的顶层添加 behaviorActions.nextTimer:{interval,motivation}，与 brief/messages 或 version/reply/memoryActions 并列，不放进实际发送的正文。工具选择、普通原生工具调用和后台任务不填写。send_voice 直接交付最终回复时，在工具参数 nextTimer 中提供这两个标签，标签不朗读。interval 表示下一次主动交流机会的间隔，只选 soon（很快）、later（一会）、long（较长）、very_long（很长）、off（不主动，不设置机会）；具体计时由控制器决定。motivation 表示你认为下一次主动聊天的理由有多充分，只选 certain（确定要主动）、likely（70%主动）、possible（50%主动）、unlikely（30%主动）、rare（10%主动）。这些是意愿档位，不是发言承诺；即使 certain，到期也可能因上下文不合适而不说话。评估交流是否自然结束、是否有值得稍后接起的话题及是否会打扰；无需编写任务目的或未来文案。不需要自动接话时选 off。此标签只管理自动定时机会；需要明确创建、查询或取消计划时仍调用 plan_opportunity，不能输出 nextOpportunity。",
+    "role": "system",
+  },
+]
+`;

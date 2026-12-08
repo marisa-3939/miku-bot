@@ -1,0 +1,23 @@
+/** Persona settings and status use matching typed dictionaries. */
+export const personaZh={title:'主人格记忆',enabled:'启用主人格与会话 Chat 协作',help:'保留事件与人物分析，再交给主人格归并。改变压力参数不会延后已经到期的任务。',
+  shortMessages:'短总结零等待条数',shortWait:'短总结最长等待',guideMessages:'指导零等待条数',guideWait:'指导最长等待',coldGuidanceMs:'冷启动指导间隔',waitingForReply:'等待 Miku 回复回执',anchor:'最近回复锚点',slides:'最近窗口沉淀范围',coldReason:'指导更新原因',invalid:'指导已失效',age:'指导达到冷启动间隔',idle:'会话达到冷启动间隔',window:'指导原位置已滑出',
+  retainedMessages:'主人格保留条数',refreshAtMessages:'主人格沉淀阈值',batchWaitMs:'归并合批等待',batchSize:'每批提交数',
+  middleTokens:'中期正文 token',longTokens:'长期正文 token',middlePacks:'中期块数',longBlocks:'长期块',middleBlocks:'中期块',format:'摘要格式',inputTokens:'主人格输入 token 上限',inputBytes:'主人格请求字节上限',requestSizes:'最近主人格请求预检',
+  guidanceBytes:'单份指导字节预算',journalBytes:'指导日志换代字节预算',status:'同步状态',reload:'刷新状态',failure:'无法读取主人格状态',
+  queue:'提交队列',pressure:'会话进度',generation:'主人格代次',guidance:'指导版本',usage:'分项计费用量（token）',
+  kind:'用途',state:'状态',count:'数量',through:'已覆盖序号',due:'到期时间',conversation:'会话',revision:'修订',entries:'窗口条目',
+  recovery:'队列恢复',queueGeneration:'队列代次',resetAt:'最近清理',discardedThrough:'已跳过序号',discarded:'已废弃',failed:'失败已结束',failed_unknown:'结果未知已结束',valid:'当前有效',missing:'尚未生成',epoch:'会话代次变化',access:'权限变化',expired:'支撑材料过期',support_changed:'支撑事实变化',injection:'最近进入模型请求',generated:'已生成',
+  pending:'待归并',consumed:'已归并',cancelled:'已取消',ready:'等待执行',running:'执行中',completed:'已完成',frozen:'需检查',superseded:'已重新排队',
+  short:'短总结',integrate:'人格归并',compact:'人格沉淀',input:'输入',output:'输出',cache:'缓存命中',none:'暂无记录',
+  guideBlock:'主人格指导材料',unknownCost:'费用按对应模型价格计算；这里显示完整计费用量。'} as const
+export const personaEn:Record<keyof typeof personaZh,string>={title:'Persona memory',enabled:'Enable persona and conversation Chat coordination',help:'Retain event and person analysis, then integrate it through the persona. Changing pressure settings does not postpone due work.',
+  shortMessages:'Short-summary zero-wait messages',shortWait:'Short-summary maximum wait',guideMessages:'Guidance zero-wait messages',guideWait:'Guidance maximum wait',coldGuidanceMs:'Cold-start guidance interval',waitingForReply:'Waiting for Miku delivery acknowledgement',anchor:'Latest reply anchor',slides:'Recent window consolidation ranges',coldReason:'Guidance refresh reason',invalid:'Guidance invalid',age:'Guidance reached the cold interval',idle:'Conversation reached the cold interval',window:'Original guidance position left the window',
+  retainedMessages:'Persona retained entries',refreshAtMessages:'Persona consolidation threshold',batchWaitMs:'Integration batch wait',batchSize:'Submissions per batch',
+  middleTokens:'Middle visible tokens',longTokens:'Long visible tokens',middlePacks:'Middle blocks',longBlocks:'Long blocks',middleBlocks:'Middle blocks',format:'Summary format',inputTokens:'Persona input token limit',inputBytes:'Persona request byte limit',requestSizes:'Recent persona request preflight',
+  guidanceBytes:'Guidance byte budget',journalBytes:'Guidance journal rollover bytes',status:'Synchronization status',reload:'Refresh status',failure:'Could not read persona status',
+  queue:'Submission queue',pressure:'Conversation progress',generation:'Persona generation',guidance:'Guidance versions',usage:'Billable usage by purpose (tokens)',
+  kind:'Purpose',state:'State',count:'Count',through:'Covered sequence',due:'Due',conversation:'Conversation',revision:'Revision',entries:'Window entries',
+  recovery:'Queue recovery',queueGeneration:'Queue generation',resetAt:'Last reset',discardedThrough:'Skipped sequence',discarded:'Discarded',failed:'Failed and retired',failed_unknown:'Unknown and retired',valid:'Currently valid',missing:'Not generated',epoch:'Conversation epoch changed',access:'Access changed',expired:'Supporting material expired',support_changed:'Supporting facts changed',injection:'Last included model request',generated:'Generated',
+  pending:'Pending',consumed:'Consumed',cancelled:'Cancelled',ready:'Ready',running:'Running',completed:'Completed',frozen:'Needs inspection',superseded:'Requeued',
+  short:'Short summary',integrate:'Persona integration',compact:'Persona consolidation',input:'Input',output:'Output',cache:'Cache hit',none:'No records',
+  guideBlock:'Persona guidance material',unknownCost:'Costs depend on model prices; complete billable token usage is shown here.'}

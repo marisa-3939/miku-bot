@@ -1,0 +1,4 @@
+laya==0.4.16
+nvidia-ml-py>=12
+
+psutil==7.2.2

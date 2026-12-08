@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+node --import tsx scripts/check-miku.ts

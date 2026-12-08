@@ -1,0 +1,17 @@
+node_modules/
+.pnpm-store/
+dist/
+runtime/
+.generated/
+.artifacts/
+.dsh-build/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.env
+.env.*
+.miku-local.cmd
+coverage/
+.venv/

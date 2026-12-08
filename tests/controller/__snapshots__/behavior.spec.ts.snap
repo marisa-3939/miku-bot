@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`appends a distinct system notice after the previous reply only on timer-origin turns > timer turn system notice 1`] = `"接下来是一次主动发言机会，根据现在上下文引出话题或随便说点"`;
+
+exports[`executes plan native calls, restricts query continuations and removes stopped tools from catalogs > plan tool model instructions 1`] = `"创建、查询或取消当前会话的未来判断机会。create 使用 delay:{value:5,unit:"minutes"}，单位支持 minutes、hours、days；不接受日期、任务目的或未来文案。成功即生效并开始计时，即使后续回复失败也保留。它只安排未来一次 Laya 判断，不保证发送消息。可根据交流自主创建；每轮最多创建一个。list 查询未结束计划；cancel 使用返回的计划 id。查询后最多再调用一轮 cancel，且只能取消本轮查询返回的可取消 id。创建或取消后直接回复。严格根据工具结果说明成功或失败，不能只口头答应或声称保证发送。"`;
+
+exports[`wakes on the third owner message in an inclusive 40 second window without guaranteeing admission 1`] = `
+[
+  "系统作息事件：<device time>，被连续消息叫醒，仍有困意。这是一条随会话窗口滚动的状态记录，可自然体现困意，不必每次重复提及。",
+]
+`;

@@ -1,0 +1,3 @@
+{"type":"public/synthetic-provenance","data":{"version":1,"source":"independently-authored","scenario":"layered-chat"}}
+{"type":"evolve/model-request","data":{"request":{"model":"m365/Claude_Sonnet","messages":[{"role":"system","content":"Synthetic public replay. All participants and data are invented."},{"role":"assistant","content":"Synthetic summary from the previous window."},{"role":"user","content":"Synthetic layered-chat scenario."}],"stream":false}}}
+{"type":"evolve/model-response","data":{"response":{"id":"synthetic-layered-chat-reply","created":1,"model":"m365/Claude_Sonnet","choices":[{"index":0,"finish_reason":"stop","message":{"role":"assistant","content":"Synthetic layered-chat reply."}}]}}}

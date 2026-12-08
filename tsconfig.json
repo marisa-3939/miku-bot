@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src/**/*.ts",
+    "tests/controller/**/*.ts",
+    "scripts/*-miku.ts",
+    "scripts/evaluate-persona-memory.ts",
+    "scripts/evaluate-persona-recovery.ts",
+    "scripts/evaluate-persona-summaries.ts",
+    "scripts/replay-chat-participation.ts",
+    "scripts/verify-functional-prompts.ts"
+  ]
+}

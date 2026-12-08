@@ -1,0 +1,16 @@
+{
+  "received": 2,
+  "reserved": [
+    "limited",
+    "healthy"
+  ],
+  "outcomes": [
+    {
+      "status": "rejected",
+      "error": "upstream_rate_limit_exceeded"
+    },
+    {
+      "status": "fulfilled"
+    }
+  ]
+}

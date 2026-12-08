@@ -1,0 +1,10 @@
+{
+  "snapshots/miku-chat/layered-chat/session.v4.jsonl": "0e480b6fbbbf8fbcea0be6687fa0ec5776e4fc154a63720e68bd19ba968ed694",
+  "snapshots/miku-chat/qq-media/session.v4.jsonl": "3c722e50f0636783c724e1a2995851fc48a2ae1c72794551b4792bb55dbcbe76",
+  "snapshots/miku-chat/functional-background/session.v4.jsonl": "994071cce7cbce84ce707f8e7c94b0d4a0fb4ea567f1229f6bdb82e25b7559d3",
+  "snapshots/miku-chat/semantic-behavior/session.v4.jsonl": "760f5b57fd140bae71ac29341f3a2b5d015adcb0842489694b3a7f4f285c04db",
+  "snapshots/miku-chat/function-inference/session.v4.jsonl": "75dd08d68c2043070a9b8a4381256e191769601192ecce4ca5c8904c7d0c195c",
+  "snapshots/miku-chat/air-reading/session.v4.jsonl": "9d767afa199fa111bc2b8033c64b92c7d7babdaea71962d741015718bc69b011",
+  "snapshots/miku-chat/person-memory/session.v4.jsonl": "f5d622423de886f72d292144a012b773ffc3f9ea6b49c74067614db77b913592",
+  "snapshots/miku-chat/send-voice/session.v4.jsonl": "17814b14d5dcaa0667c87c93e5e7f5b7a7d03854021d1b1a91ab7fd26ce81732"
+}

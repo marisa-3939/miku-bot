@@ -1,0 +1,16 @@
+{
+  "received": 2,
+  "reserved": [
+    "limited",
+    "healthy"
+  ],
+  "outcomes": [
+    {
+      "status": "rejected",
+      "error": "model_not_available"
+    },
+    {
+      "status": "fulfilled"
+    }
+  ]
+}

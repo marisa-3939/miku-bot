@@ -1,0 +1,38 @@
+name: Miku Bot
+on:
+  push:
+    branches: [main, codex/dsh-runtime-migration, codex/continuity-persona-agent-eval]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.21.0'
+      - run: npm install --global pnpm@11.28.5
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run typecheck
+      - run: pnpm run lint
+      - run: pnpm test
+      - run: pnpm run test:console
+      - run: pnpm run check
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r services/test-requirements.txt
+      - run: python -m pytest services/laya services/tts/test_server.py -q
+      - run: python -m unittest discover -s services/laya -p test_*.py
+      - run: pnpm run build
+      - run: pnpm run test:install
+        if: runner.os == 'Windows'

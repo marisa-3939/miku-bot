@@ -1,0 +1,31 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`waits for unscoped HTTP 429 without blocking another channel: 429 'seconds' > numeric-or-missing-code-seconds 1`] = `
+{
+  "failure": {
+    "code": "rate_limit_exceeded",
+    "httpStatus": 429,
+  },
+  "received": 3,
+  "reserved": [
+    "rejected",
+    "other-channel",
+    "after-cooldown",
+  ],
+}
+`;
+
+exports[`waits for unscoped HTTP 429 without blocking another channel: undefined 'date' > numeric-or-missing-code-date 1`] = `
+{
+  "failure": {
+    "code": "rate_limit_exceeded",
+    "httpStatus": 429,
+  },
+  "received": 3,
+  "reserved": [
+    "rejected",
+    "other-channel",
+    "after-cooldown",
+  ],
+}
+`;

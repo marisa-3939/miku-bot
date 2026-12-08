@@ -1,0 +1,16 @@
+{
+  "received": 1,
+  "reserved": [
+    "limited"
+  ],
+  "outcomes": [
+    {
+      "status": "rejected",
+      "error": "authentication_required"
+    },
+    {
+      "status": "rejected",
+      "error": "GatewayAuthenticationRequired"
+    }
+  ]
+}

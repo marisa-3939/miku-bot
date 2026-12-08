@@ -1,0 +1,62 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`commits voice timer labels only with the acknowledged speech and keeps them out of audio text > voice final call and timer metadata 1`] = `
+{
+  "description": "通过 send_voice 向当前会话发送一句日语语音。text 只填写一句可以直接朗读的日语，不附中文翻译、说明、旁白、情感标签或其他控制标记。工具使用固定音色与当前推理配置，不接受平台、收件人、声音或采样参数。可按聊天情境自主选择。若同时选择其他工具，先执行其他工具，再根据结果独立调用 send_voice。参数中包含 nextTimer 时，必须填写 interval 与 motivation，使用已有定时主动档位；它们只是后台标签，不放入 text，不朗读。成功发送后本轮直接结束，无需再回复或确认。明确失败后只能改用普通文字，不重试语音；结果不明时停止，不声称已发送或未发送。",
+  "nativeTools": [
+    {
+      "function": {
+        "description": "通过 send_voice 向当前会话发送一句日语语音。text 只填写一句可以直接朗读的日语，不附中文翻译、说明、旁白、情感标签或其他控制标记。工具使用固定音色与当前推理配置，不接受平台、收件人、声音或采样参数。可按聊天情境自主选择。若同时选择其他工具，先执行其他工具，再根据结果独立调用 send_voice。参数中包含 nextTimer 时，必须填写 interval 与 motivation，使用已有定时主动档位；它们只是后台标签，不放入 text，不朗读。成功发送后本轮直接结束，无需再回复或确认。明确失败后只能改用普通文字，不重试语音；结果不明时停止，不声称已发送或未发送。",
+        "name": "send_voice",
+        "parameters": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": false,
+          "properties": {
+            "emotionDelta": {},
+            "nextTimer": {
+              "additionalProperties": false,
+              "properties": {
+                "interval": {
+                  "enum": [
+                    "soon",
+                    "later",
+                    "long",
+                    "very_long",
+                    "off",
+                  ],
+                  "type": "string",
+                },
+                "motivation": {
+                  "enum": [
+                    "certain",
+                    "likely",
+                    "possible",
+                    "unlikely",
+                    "rare",
+                  ],
+                  "type": "string",
+                },
+              },
+              "required": [
+                "interval",
+                "motivation",
+              ],
+              "type": "object",
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string",
+            },
+          },
+          "required": [
+            "text",
+            "nextTimer",
+          ],
+          "type": "object",
+        },
+      },
+      "type": "function",
+    },
+  ],
+}
+`;

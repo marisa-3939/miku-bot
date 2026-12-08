@@ -1,0 +1,31 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`distinguishes listed, exhausted, retry-ready and authentication states without reserving recovery > Chat admission observations do not imply successful inference 1`] = `
+{
+  "authentication": {
+    "channel": null,
+    "model": "chat",
+    "retryAt": null,
+    "state": "authentication_required",
+  },
+  "calls": 0,
+  "limited": {
+    "channel": null,
+    "model": "chat",
+    "retryAt": 1010,
+    "state": "model_cooldown",
+  },
+  "listed": {
+    "channel": null,
+    "model": "chat",
+    "retryAt": null,
+    "state": "listed",
+  },
+  "retry": {
+    "channel": null,
+    "model": "chat",
+    "retryAt": null,
+    "state": "retry_ready",
+  },
+}
+`;

@@ -1,0 +1,40 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`identifies model and tool admission failures without reserving or exposing request content > pre-inference admission failures 1`] = `
+{
+  "requests": 0,
+  "reserved": 0,
+  "results": [
+    {
+      "body": {
+        "error": {
+          "code": "WORKER_MODEL_CHANGED",
+          "message": "WORKER_MODEL_CHANGED",
+          "type": "evolve_broker_error",
+        },
+      },
+      "status": 400,
+    },
+    {
+      "body": {
+        "error": {
+          "code": "WORKER_TOOL_FORBIDDEN",
+          "message": "WORKER_TOOL_FORBIDDEN",
+          "type": "evolve_broker_error",
+        },
+      },
+      "status": 400,
+    },
+    {
+      "body": {
+        "error": {
+          "code": "BROKER_REQUEST_INVALID",
+          "message": "BROKER_REQUEST_INVALID",
+          "type": "evolve_broker_error",
+        },
+      },
+      "status": 400,
+    },
+  ],
+}
+`;

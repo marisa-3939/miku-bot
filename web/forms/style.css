@@ -1,0 +1,8 @@
+
+/* Manager forms share this style across Dashboard and retained management pages. */
+input.manager-checkbox { appearance: none; width: 24px; height: 24px; flex: 0 0 24px; margin: 0; border: 1px solid var(--dsw-alias-label-primary); border-radius: 3px; background: var(--dsw-alias-bg-base); display: inline-grid; place-content: center; vertical-align: middle; cursor: pointer; }
+input.manager-checkbox:checked { background: var(--dsw-alias-label-primary); }
+input.manager-checkbox:checked::after { content: ''; width: 10px; height: 6px; border-left: 2px solid var(--dsw-alias-bg-base); border-bottom: 2px solid var(--dsw-alias-bg-base); transform: rotate(-45deg) translateY(-1px); }
+input.manager-checkbox:focus-visible { outline: 2px solid var(--dsw-alias-label-primary); outline-offset: 3px; }
+input.manager-checkbox:disabled { opacity: .4; cursor: default; }
+label:has(> input.manager-checkbox) { display: flex; flex-direction: row; align-items: center; gap: 12px; width: fit-content; }

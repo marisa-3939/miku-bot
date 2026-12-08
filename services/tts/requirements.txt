@@ -1,0 +1,4 @@
+numpy==2.5.4
+soundfile==0.14.0
+nvidia-ml-py==13.615.71
+psutil==7.2.2

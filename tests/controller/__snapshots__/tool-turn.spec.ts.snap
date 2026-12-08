@@ -1,0 +1,50 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`loads only selected documentation, waits for the complete batch and preserves order on recovery 1`] = `
+[
+  {
+    "content": "{"is_main_text":false,"tools":["alpha","beta"]}",
+    "role": "assistant",
+  },
+  {
+    "content": "工具参数阶段：根据以下用法提交至少一个所选工具的原生调用，不输出正文，不必强行调用所有已选工具。
+alpha: alpha detailed usage
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","properties":{"value":{"type":"string"}},"required":["value"],"additionalProperties":false}
+beta: beta detailed usage
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","properties":{"value":{"type":"string"}},"required":["value"],"additionalProperties":false}",
+    "role": "system",
+  },
+  {
+    "content": null,
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "function": {
+          "arguments": "{"value":"x"}",
+          "name": "alpha",
+        },
+        "id": "a",
+        "type": "function",
+      },
+      {
+        "function": {
+          "arguments": "{"value":"x"}",
+          "name": "beta",
+        },
+        "id": "b",
+        "type": "function",
+      },
+    ],
+  },
+  {
+    "content": "result",
+    "role": "tool",
+    "tool_call_id": "a",
+  },
+  {
+    "content": "result",
+    "role": "tool",
+    "tool_call_id": "b",
+  },
+]
+`;

@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`appends recalls below an unchanged cached prefix and keeps their source message > voice face and poke sources 1`] = `
+[
+  "[语音消息，zh：明天去京都][QQ表情：微笑][戳一戳：22 戳了 11]",
+]
+`;
